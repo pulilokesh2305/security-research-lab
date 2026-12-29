@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security Research Lab</title>
+  <meta name="description" content="A small public website for a security configuration assessment exercise.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">Security Research Lab</a>
+    <span class="tag">Learning project</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">WEB SECURITY · PRACTICAL EXERCISE</p>
+      <h1>Understanding website security, one finding at a time.</h1>
+      <p class="intro">This static site is a learning project created to practise reviewing publicly observable website security configuration and documenting evidence-based remediation.</p>
+      <a class="link" href="#scope">View assessment scope ↓</a>
+    </section>
+    <section class="panel" id="scope">
+      <h2>Assessment scope</h2>
+      <p>Only non-invasive checks of this public website are in scope. No login attempts, exploitation, stress testing, or access to other systems is authorised.</p>
+      <div class="grid">
+        <article><h3>Review</h3><p>Observe public HTTP response and browser-facing security configuration.</p></article>
+        <article><h3>Validate</h3><p>Confirm each reported issue using the scanner evidence before describing impact.</p></article>
+        <article><h3>Remediate</h3><p>Recommend proportionate fixes and explain how to verify them.</p></article>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Research principles</h2>
+      <ul>
+        <li>Report only findings supported by evidence.</li>
+        <li>Distinguish configuration weaknesses from confirmed vulnerabilities.</li>
+        <li>Explain realistic impact without claiming an exploit was performed.</li>
+        <li>Retest after remediation.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>Educational security research project · No user data is collected by this page.</footer>
+</body>
+</html>
